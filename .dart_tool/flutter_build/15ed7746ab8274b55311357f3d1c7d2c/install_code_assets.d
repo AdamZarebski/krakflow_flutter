@@ -1,0 +1,1 @@
+ C:\\Users\\adamz\\Desktop\\krakflow_flutter\\.dart_tool\\flutter_build\\15ed7746ab8274b55311357f3d1c7d2c\\native_assets.json: 
